@@ -5,7 +5,7 @@ go 1.24.1
 replace github.com/numaproj/numaflow-go => ../../..
 
 require (
-	github.com/numaproj/numaflow-go v0.10.1
+	github.com/numaproj/numaflow-go v0.13.0
 	go.opentelemetry.io/otel v1.28.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.28.0
 	go.opentelemetry.io/otel/sdk v1.28.0

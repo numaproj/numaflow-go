@@ -8,7 +8,7 @@ require (
 	github.com/Masterminds/sprig/v3 v3.3.0
 	github.com/araddon/dateparse v0.0.0-20210429162001-6b43995a97de
 	github.com/expr-lang/expr v1.17.5
-	github.com/numaproj/numaflow-go v0.10.1
+	github.com/numaproj/numaflow-go v0.13.0
 )
 
 require (

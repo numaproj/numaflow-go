@@ -7,7 +7,7 @@ toolchain go1.23.1
 replace github.com/numaproj/numaflow-go => ../../..
 
 require (
-	github.com/numaproj/numaflow-go v0.10.1
+	github.com/numaproj/numaflow-go v0.13.0
 	github.com/stretchr/testify v1.9.0
 )
 
