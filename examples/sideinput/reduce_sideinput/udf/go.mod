@@ -8,7 +8,7 @@ replace github.com/numaproj/numaflow-go => ../../../..
 
 require (
 	github.com/fsnotify/fsnotify v1.7.0
-	github.com/numaproj/numaflow-go v0.10.1
+	github.com/numaproj/numaflow-go v0.13.0
 )
 
 require (
